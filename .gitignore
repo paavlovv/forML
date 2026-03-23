@@ -1,0 +1,25 @@
+# Виртуальные окружения
+.venv/
+venv/
+
+# Python кеш
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# Данные — не коммитим сырые и промежуточные файлы
+data/raw/
+data/cleaned/
+
+# Финальные данные тоже не коммитим (большие файлы)
+data/processed/
+
+# MLflow
+mlflow.db
+mlruns_artifacts/
+mlruns/
